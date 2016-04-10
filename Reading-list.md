@@ -5,3 +5,7 @@
 * [Awesome Redux](https://github.com/xgrommx/awesome-redux)
 * [Redux TODO MVC](https://github.com/reactjs/redux/tree/master/examples/todomvc)
 * [TDD/BDD React](https://github.com/Cmdv/Essential-TDD-BDD-React-list)
+
+## REST
+* [REST tutorial](http://www.restapitutorial.com/)
+
