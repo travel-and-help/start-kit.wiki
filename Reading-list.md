@@ -6,6 +6,10 @@
 * [Redux TODO MVC](https://github.com/reactjs/redux/tree/master/examples/todomvc)
 * [TDD/BDD React](https://github.com/Cmdv/Essential-TDD-BDD-React-list)
 
+## Components
+* [Redux components examples](https://github.com/reactjs/redux/tree/master/examples)
+* [React patterns](https://github.com/planningcenter/react-patterns)
+
 ## REST
 * [REST tutorial](http://www.restapitutorial.com/)
 
