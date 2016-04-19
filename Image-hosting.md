@@ -7,15 +7,18 @@ Body of request should contains  form data field "file"  with binary code of ima
 
 Example of response:
 
-`{  "fieldname": "file",
+```javascript
+{  
+    "fieldname": "file",
     "originalname": "b85bf28s-960.jpg",
     "encoding": "7bit",
     "mimetype": "image/jpeg",
     "destination": "public/",
     "filename": "fe172288d8be7031eb88f17dbfbf56c6",
     "path": "public/fe172288d8be7031eb88f17dbfbf56c6",
-    "size": 99724 }`
-
+    "size": 99724 
+}
+```
 You can use field "path" for downloading an image. 
 Example: `http://ec2-52-35-85-119.us-west-2.compute.amazonaws.com:8080/public/a67d963fb77561da6448e2590685ce1f`
 
