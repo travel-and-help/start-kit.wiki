@@ -1,5 +1,1 @@
-Requirement & high level ETAs - 
-[Requirement & high level ETAs](https://docs.google.com/spreadsheets/d/1hnC0g5IyBapBi0VdGx7oDaNiEI1xevJIMLJ-Zvy81e0/edit?ts=56d96288#gid=369457039)
-
-Design mock-ups - 
-[Design mock-ups](https://projects.invisionapp.com/share/Q66S0N79F#/screens)
+Travel and Help is a mobile application, which lets travelers perform some social activities called challenges in chosen city or country. Challenge makers will have the possibility to create social challenges and they will be posted after verification.
