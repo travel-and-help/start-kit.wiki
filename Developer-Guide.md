@@ -3,3 +3,4 @@
 * Environment: https://github.com/travel-and-help/start-kit/wiki/Environment
 * NPM scripts: https://github.com/travel-and-help/start-kit/wiki/NPM-scripts
 * Database: https://github.com/travel-and-help/start-kit/wiki/Database
+* Cordova: https://github.com/travel-and-help/start-kit/wiki/Cordova-setup
