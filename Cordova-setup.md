@@ -46,5 +46,5 @@ For detailed info please reference to [Android setup guide](https://cordova.apac
 * ``` npm run cordova:device android``` deploy app on device
 
 
-## Debug Cordova app
+## Debugging Cordova app
 * [Debugging iOS PhoneGap Apps with Safari's Web Inspector](http://phonegap-tips.com/articles/debugging-ios-phonegap-apps-with-safaris-web-inspector.html)
